@@ -1,0 +1,2942 @@
+solid Mesh.segmented
+facet normal 0 0 -2700.59
+outer loop
+vertex 567.923 121.481 1
+vertex 576.983 93.9785 1
+vertex 488.402 64.7967 1
+endloop
+endfacet
+facet normal 0 0 -2700.59
+outer loop
+vertex 479.341 92.2991 1
+vertex 567.923 121.481 1
+vertex 488.402 64.7967 1
+endloop
+endfacet
+facet normal -385.033 -126.843 0
+outer loop
+vertex 479.341 92.2991 1
+vertex 488.402 64.7967 15
+vertex 479.341 92.2991 15
+endloop
+endfacet
+facet normal -385.033 -126.843 0
+outer loop
+vertex 479.341 92.2991 1
+vertex 488.402 64.7967 1
+vertex 488.402 64.7967 15
+endloop
+endfacet
+facet normal 408.545 -1240.14 0
+outer loop
+vertex 488.402 64.7967 1
+vertex 576.983 93.9785 15
+vertex 488.402 64.7967 15
+endloop
+endfacet
+facet normal 408.545 -1240.14 0
+outer loop
+vertex 488.402 64.7967 1
+vertex 576.983 93.9785 1
+vertex 576.983 93.9785 15
+endloop
+endfacet
+facet normal 385.033 126.843 0
+outer loop
+vertex 576.983 93.9785 1
+vertex 567.923 121.481 15
+vertex 576.983 93.9785 15
+endloop
+endfacet
+facet normal 385.033 126.843 0
+outer loop
+vertex 576.983 93.9785 1
+vertex 567.923 121.481 1
+vertex 567.923 121.481 15
+endloop
+endfacet
+facet normal -408.545 1240.14 0
+outer loop
+vertex 567.923 121.481 1
+vertex 479.341 92.2991 15
+vertex 567.923 121.481 15
+endloop
+endfacet
+facet normal -408.545 1240.14 0
+outer loop
+vertex 567.923 121.481 1
+vertex 479.341 92.2991 1
+vertex 479.341 92.2991 15
+endloop
+endfacet
+facet normal 0 0 2700.59
+outer loop
+vertex 488.402 64.7967 15
+vertex 576.983 93.9785 15
+vertex 567.923 121.481 15
+endloop
+endfacet
+facet normal 0 0 2700.59
+outer loop
+vertex 479.341 92.2991 15
+vertex 488.402 64.7967 15
+vertex 567.923 121.481 15
+endloop
+endfacet
+facet normal 0 0 -13677.2
+outer loop
+vertex 70.6817 1318.85 1
+vertex 222.049 1236.62 1
+vertex 137.801 1192.03 1
+endloop
+endfacet
+facet normal 0 0 -13677.2
+outer loop
+vertex 70.6817 1318.85 1
+vertex 154.93 1363.44 1
+vertex 222.049 1236.62 1
+endloop
+endfacet
+facet normal -13443.1 -7114.69 0
+outer loop
+vertex 70.6817 1318.85 1
+vertex 137.801 1192.03 107
+vertex 70.6817 1318.85 107
+endloop
+endfacet
+facet normal -13443.1 -7114.69 0
+outer loop
+vertex 70.6817 1318.85 1
+vertex 137.801 1192.03 1
+vertex 137.801 1192.03 107
+endloop
+endfacet
+facet normal 4726.32 -8930.28 0
+outer loop
+vertex 137.801 1192.03 1
+vertex 222.049 1236.62 107
+vertex 137.801 1192.03 107
+endloop
+endfacet
+facet normal 4726.32 -8930.28 0
+outer loop
+vertex 137.801 1192.03 1
+vertex 222.049 1236.62 1
+vertex 222.049 1236.62 107
+endloop
+endfacet
+facet normal 13443.1 7114.69 0
+outer loop
+vertex 222.049 1236.62 1
+vertex 154.93 1363.44 107
+vertex 222.049 1236.62 107
+endloop
+endfacet
+facet normal 13443.1 7114.69 0
+outer loop
+vertex 222.049 1236.62 1
+vertex 154.93 1363.44 1
+vertex 154.93 1363.44 107
+endloop
+endfacet
+facet normal -4726.32 8930.28 0
+outer loop
+vertex 154.93 1363.44 1
+vertex 70.6817 1318.85 107
+vertex 154.93 1363.44 107
+endloop
+endfacet
+facet normal -4726.32 8930.28 0
+outer loop
+vertex 154.93 1363.44 1
+vertex 70.6817 1318.85 1
+vertex 70.6817 1318.85 107
+endloop
+endfacet
+facet normal 0 0 13677.2
+outer loop
+vertex 70.6817 1318.85 107
+vertex 222.049 1236.62 107
+vertex 154.93 1363.44 107
+endloop
+endfacet
+facet normal 0 0 13677.2
+outer loop
+vertex 70.6817 1318.85 107
+vertex 137.801 1192.03 107
+vertex 222.049 1236.62 107
+endloop
+endfacet
+facet normal 0 0 -13663
+outer loop
+vertex 95.0838 1495.33 1
+vertex 154.718 1369.27 1
+vertex 66.1549 1327.37 1
+endloop
+endfacet
+facet normal 0 0 -13663
+outer loop
+vertex 6.52035 1453.44 1
+vertex 95.0838 1495.33 1
+vertex 66.1549 1327.37 1
+endloop
+endfacet
+facet normal -13362.7 -6321.26 0
+outer loop
+vertex 6.52035 1453.44 1
+vertex 66.1549 1327.37 107
+vertex 6.52035 1453.44 107
+endloop
+endfacet
+facet normal -13362.7 -6321.26 0
+outer loop
+vertex 6.52035 1453.44 1
+vertex 66.1549 1327.37 1
+vertex 66.1549 1327.37 107
+endloop
+endfacet
+facet normal 4440.87 -9387.72 0
+outer loop
+vertex 66.1549 1327.37 1
+vertex 154.718 1369.27 107
+vertex 66.1549 1327.37 107
+endloop
+endfacet
+facet normal 4440.87 -9387.72 0
+outer loop
+vertex 66.1549 1327.37 1
+vertex 154.718 1369.27 1
+vertex 154.718 1369.27 107
+endloop
+endfacet
+facet normal 13362.7 6321.26 0
+outer loop
+vertex 154.718 1369.27 1
+vertex 95.0838 1495.33 107
+vertex 154.718 1369.27 107
+endloop
+endfacet
+facet normal 13362.7 6321.26 0
+outer loop
+vertex 154.718 1369.27 1
+vertex 95.0838 1495.33 1
+vertex 95.0838 1495.33 107
+endloop
+endfacet
+facet normal -4440.88 9387.72 0
+outer loop
+vertex 95.0838 1495.33 1
+vertex 6.52035 1453.44 107
+vertex 95.0838 1495.33 107
+endloop
+endfacet
+facet normal -4440.88 9387.72 0
+outer loop
+vertex 95.0838 1495.33 1
+vertex 6.52035 1453.44 1
+vertex 6.52035 1453.44 107
+endloop
+endfacet
+facet normal 0 0 13663
+outer loop
+vertex 66.1549 1327.37 107
+vertex 154.718 1369.27 107
+vertex 95.0838 1495.33 107
+endloop
+endfacet
+facet normal 0 0 13663
+outer loop
+vertex 6.52035 1453.44 107
+vertex 66.1549 1327.37 107
+vertex 95.0838 1495.33 107
+endloop
+endfacet
+facet normal 0 0 -25289.5
+outer loop
+vertex 748.754 1792.27 1
+vertex 790.518 1681.98 1
+vertex 589.966 1606.04 1
+endloop
+endfacet
+facet normal 0 0 -25289.5
+outer loop
+vertex 548.202 1716.32 1
+vertex 748.754 1792.27 1
+vertex 589.966 1606.04 1
+endloop
+endfacet
+facet normal -9374.07 -3549.95 0
+outer loop
+vertex 548.202 1716.32 1
+vertex 589.966 1606.04 86
+vertex 548.202 1716.32 86
+endloop
+endfacet
+facet normal -9374.07 -3549.95 0
+outer loop
+vertex 548.202 1716.32 1
+vertex 589.966 1606.04 1
+vertex 589.966 1606.04 86
+endloop
+endfacet
+facet normal 6455.64 -17046.9 0
+outer loop
+vertex 589.966 1606.04 1
+vertex 790.518 1681.98 86
+vertex 589.966 1606.04 86
+endloop
+endfacet
+facet normal 6455.64 -17046.9 0
+outer loop
+vertex 589.966 1606.04 1
+vertex 790.518 1681.98 1
+vertex 790.518 1681.98 86
+endloop
+endfacet
+facet normal 9374.07 3549.94 0
+outer loop
+vertex 790.518 1681.98 1
+vertex 748.754 1792.27 86
+vertex 790.518 1681.98 86
+endloop
+endfacet
+facet normal 9374.07 3549.94 0
+outer loop
+vertex 790.518 1681.98 1
+vertex 748.754 1792.27 1
+vertex 748.754 1792.27 86
+endloop
+endfacet
+facet normal -6455.64 17046.9 0
+outer loop
+vertex 748.754 1792.27 1
+vertex 548.202 1716.32 86
+vertex 748.754 1792.27 86
+endloop
+endfacet
+facet normal -6455.64 17046.9 0
+outer loop
+vertex 748.754 1792.27 1
+vertex 548.202 1716.32 1
+vertex 548.202 1716.32 86
+endloop
+endfacet
+facet normal 0 0 25289.5
+outer loop
+vertex 589.966 1606.04 86
+vertex 790.518 1681.98 86
+vertex 748.754 1792.27 86
+endloop
+endfacet
+facet normal 0 0 25289.5
+outer loop
+vertex 548.202 1716.32 86
+vertex 589.966 1606.04 86
+vertex 748.754 1792.27 86
+endloop
+endfacet
+facet normal 0 0 -18326.4
+outer loop
+vertex 1025.5 1742.31 1
+vertex 1101 1588.56 1
+vertex 1004.96 1541.4 1
+endloop
+endfacet
+facet normal 0 0 -18326.5
+outer loop
+vertex 929.462 1695.14 1
+vertex 1025.5 1742.31 1
+vertex 1004.96 1541.4 1
+endloop
+endfacet
+facet normal -5227.2 -2566.93 0
+outer loop
+vertex 929.462 1695.14 1
+vertex 1004.96 1541.4 35
+vertex 929.462 1695.14 35
+endloop
+endfacet
+facet normal -5227.2 -2566.93 0
+outer loop
+vertex 929.462 1695.14 1
+vertex 1004.96 1541.4 1
+vertex 1004.96 1541.4 35
+endloop
+endfacet
+facet normal 1603.57 -3265.44 0
+outer loop
+vertex 1004.96 1541.4 1
+vertex 1101 1588.56 35
+vertex 1004.96 1541.4 35
+endloop
+endfacet
+facet normal 1603.57 -3265.44 0
+outer loop
+vertex 1004.96 1541.4 1
+vertex 1101 1588.56 1
+vertex 1101 1588.56 35
+endloop
+endfacet
+facet normal 5227.2 2566.93 0
+outer loop
+vertex 1101 1588.56 1
+vertex 1025.5 1742.31 35
+vertex 1101 1588.56 35
+endloop
+endfacet
+facet normal 5227.2 2566.93 0
+outer loop
+vertex 1101 1588.56 1
+vertex 1025.5 1742.31 1
+vertex 1025.5 1742.31 35
+endloop
+endfacet
+facet normal -1603.57 3265.45 0
+outer loop
+vertex 1025.5 1742.31 1
+vertex 929.462 1695.14 35
+vertex 1025.5 1742.31 35
+endloop
+endfacet
+facet normal -1603.57 3265.45 0
+outer loop
+vertex 1025.5 1742.31 1
+vertex 929.462 1695.14 1
+vertex 929.462 1695.14 35
+endloop
+endfacet
+facet normal 0 0 18326.4
+outer loop
+vertex 1004.96 1541.4 35
+vertex 1101 1588.56 35
+vertex 1025.5 1742.31 35
+endloop
+endfacet
+facet normal 0 0 18326.5
+outer loop
+vertex 929.462 1695.14 35
+vertex 1004.96 1541.4 35
+vertex 1025.5 1742.31 35
+endloop
+endfacet
+facet normal 0 0 -2626.26
+outer loop
+vertex 1520.94 1126.12 1
+vertex 1528.08 1108.15 1
+vertex 1401.9 1058.03 1
+endloop
+endfacet
+facet normal 0 0 -2626.26
+outer loop
+vertex 1394.76 1076.01 1
+vertex 1520.94 1126.12 1
+vertex 1401.9 1058.03 1
+endloop
+endfacet
+facet normal -143.824 -57.1201 0
+outer loop
+vertex 1394.76 1076.01 1
+vertex 1401.9 1058.03 9
+vertex 1394.76 1076.01 9
+endloop
+endfacet
+facet normal -143.824 -57.1201 0
+outer loop
+vertex 1394.76 1076.01 1
+vertex 1401.9 1058.03 1
+vertex 1401.9 1058.03 9
+endloop
+endfacet
+facet normal 400.9 -1009.43 0
+outer loop
+vertex 1401.9 1058.03 1
+vertex 1528.08 1108.15 9
+vertex 1401.9 1058.03 9
+endloop
+endfacet
+facet normal 400.9 -1009.43 0
+outer loop
+vertex 1401.9 1058.03 1
+vertex 1528.08 1108.15 1
+vertex 1528.08 1108.15 9
+endloop
+endfacet
+facet normal 143.824 57.1201 0
+outer loop
+vertex 1528.08 1108.15 1
+vertex 1520.94 1126.12 9
+vertex 1528.08 1108.15 9
+endloop
+endfacet
+facet normal 143.824 57.1201 0
+outer loop
+vertex 1528.08 1108.15 1
+vertex 1520.94 1126.12 1
+vertex 1520.94 1126.12 9
+endloop
+endfacet
+facet normal -400.9 1009.43 0
+outer loop
+vertex 1520.94 1126.12 1
+vertex 1394.76 1076.01 9
+vertex 1520.94 1126.12 9
+endloop
+endfacet
+facet normal -400.9 1009.43 0
+outer loop
+vertex 1520.94 1126.12 1
+vertex 1394.76 1076.01 1
+vertex 1394.76 1076.01 9
+endloop
+endfacet
+facet normal 0 0 2626.26
+outer loop
+vertex 1401.9 1058.03 9
+vertex 1528.08 1108.15 9
+vertex 1520.94 1126.12 9
+endloop
+endfacet
+facet normal 0 0 2626.26
+outer loop
+vertex 1394.76 1076.01 9
+vertex 1401.9 1058.03 9
+vertex 1520.94 1126.12 9
+endloop
+endfacet
+facet normal 0 0 -3766.31
+outer loop
+vertex 1829.64 1108.64 1
+vertex 1849.98 1064.8 1
+vertex 1779.29 1032 1
+endloop
+endfacet
+facet normal 0 0 -3766.3
+outer loop
+vertex 1758.95 1075.84 1
+vertex 1829.64 1108.64 1
+vertex 1779.29 1032 1
+endloop
+endfacet
+facet normal -306.893 -142.375 0
+outer loop
+vertex 1758.95 1075.84 1
+vertex 1779.29 1032 8
+vertex 1758.95 1075.84 8
+endloop
+endfacet
+facet normal -306.893 -142.375 0
+outer loop
+vertex 1758.95 1075.84 1
+vertex 1779.29 1032 1
+vertex 1779.29 1032 8
+endloop
+endfacet
+facet normal 229.568 -494.843 0
+outer loop
+vertex 1779.29 1032 1
+vertex 1849.98 1064.8 8
+vertex 1779.29 1032 8
+endloop
+endfacet
+facet normal 229.568 -494.843 0
+outer loop
+vertex 1779.29 1032 1
+vertex 1849.98 1064.8 1
+vertex 1849.98 1064.8 8
+endloop
+endfacet
+facet normal 306.894 142.375 0
+outer loop
+vertex 1849.98 1064.8 1
+vertex 1829.64 1108.64 8
+vertex 1849.98 1064.8 8
+endloop
+endfacet
+facet normal 306.894 142.375 0
+outer loop
+vertex 1849.98 1064.8 1
+vertex 1829.64 1108.64 1
+vertex 1829.64 1108.64 8
+endloop
+endfacet
+facet normal -229.569 494.843 0
+outer loop
+vertex 1829.64 1108.64 1
+vertex 1758.95 1075.84 8
+vertex 1829.64 1108.64 8
+endloop
+endfacet
+facet normal -229.569 494.843 0
+outer loop
+vertex 1829.64 1108.64 1
+vertex 1758.95 1075.84 1
+vertex 1758.95 1075.84 8
+endloop
+endfacet
+facet normal 0 0 3766.31
+outer loop
+vertex 1779.29 1032 8
+vertex 1849.98 1064.8 8
+vertex 1829.64 1108.64 8
+endloop
+endfacet
+facet normal 0 0 3766.3
+outer loop
+vertex 1758.95 1075.84 8
+vertex 1779.29 1032 8
+vertex 1829.64 1108.64 8
+endloop
+endfacet
+facet normal 0 0 -4194.77
+outer loop
+vertex 1460.66 971.875 1
+vertex 1550.9 935.697 1
+vertex 1510.51 905.405 1
+endloop
+endfacet
+facet normal 0 0 -4194.77
+outer loop
+vertex 1460.66 971.875 1
+vertex 1501.05 1002.17 1
+vertex 1550.9 935.697 1
+endloop
+endfacet
+facet normal -66.4694 -49.8519 0
+outer loop
+vertex 1460.66 971.875 1
+vertex 1510.51 905.405 2
+vertex 1460.66 971.875 2
+endloop
+endfacet
+facet normal -66.4694 -49.8519 0
+outer loop
+vertex 1460.66 971.875 1
+vertex 1510.51 905.405 1
+vertex 1510.51 905.405 2
+endloop
+endfacet
+facet normal 30.292 -40.3894 0
+outer loop
+vertex 1510.51 905.405 1
+vertex 1550.9 935.697 2
+vertex 1510.51 905.405 2
+endloop
+endfacet
+facet normal 30.292 -40.3894 0
+outer loop
+vertex 1510.51 905.405 1
+vertex 1550.9 935.697 1
+vertex 1550.9 935.697 2
+endloop
+endfacet
+facet normal 66.4694 49.8521 0
+outer loop
+vertex 1550.9 935.697 1
+vertex 1501.05 1002.17 2
+vertex 1550.9 935.697 2
+endloop
+endfacet
+facet normal 66.4694 49.8521 0
+outer loop
+vertex 1550.9 935.697 1
+vertex 1501.05 1002.17 1
+vertex 1501.05 1002.17 2
+endloop
+endfacet
+facet normal -30.292 40.3893 0
+outer loop
+vertex 1501.05 1002.17 1
+vertex 1460.66 971.875 2
+vertex 1501.05 1002.17 2
+endloop
+endfacet
+facet normal -30.292 40.3893 0
+outer loop
+vertex 1501.05 1002.17 1
+vertex 1460.66 971.875 1
+vertex 1460.66 971.875 2
+endloop
+endfacet
+facet normal 0 0 4194.77
+outer loop
+vertex 1460.66 971.875 2
+vertex 1550.9 935.697 2
+vertex 1501.05 1002.17 2
+endloop
+endfacet
+facet normal 0 0 4194.77
+outer loop
+vertex 1460.66 971.875 2
+vertex 1510.51 905.405 2
+vertex 1550.9 935.697 2
+endloop
+endfacet
+facet normal 0 0 -1502.69
+outer loop
+vertex 1044.87 330.209 1
+vertex 1125.62 340.943 1
+vertex 1051.68 312.505 1
+endloop
+endfacet
+facet normal 0 0 -1502.69
+outer loop
+vertex 1044.87 330.209 1
+vertex 1118.81 358.647 1
+vertex 1125.62 340.943 1
+endloop
+endfacet
+facet normal -938.319 -360.888 0
+outer loop
+vertex 1044.87 330.209 1
+vertex 1051.68 312.505 54
+vertex 1044.87 330.209 54
+endloop
+endfacet
+facet normal -938.319 -360.888 0
+outer loop
+vertex 1044.87 330.209 1
+vertex 1051.68 312.505 1
+vertex 1051.68 312.505 54
+endloop
+endfacet
+facet normal 1507.24 -3918.83 0
+outer loop
+vertex 1051.68 312.505 1
+vertex 1125.62 340.943 54
+vertex 1051.68 312.505 54
+endloop
+endfacet
+facet normal 1507.24 -3918.83 0
+outer loop
+vertex 1051.68 312.505 1
+vertex 1125.62 340.943 1
+vertex 1125.62 340.943 54
+endloop
+endfacet
+facet normal 938.319 360.894 0
+outer loop
+vertex 1125.62 340.943 1
+vertex 1118.81 358.647 54
+vertex 1125.62 340.943 54
+endloop
+endfacet
+facet normal 938.319 360.894 0
+outer loop
+vertex 1125.62 340.943 1
+vertex 1118.81 358.647 1
+vertex 1118.81 358.647 54
+endloop
+endfacet
+facet normal -1507.24 3918.82 0
+outer loop
+vertex 1118.81 358.647 1
+vertex 1044.87 330.209 54
+vertex 1118.81 358.647 54
+endloop
+endfacet
+facet normal -1507.24 3918.82 0
+outer loop
+vertex 1118.81 358.647 1
+vertex 1044.87 330.209 1
+vertex 1044.87 330.209 54
+endloop
+endfacet
+facet normal 0 0 1502.69
+outer loop
+vertex 1044.87 330.209 54
+vertex 1125.62 340.943 54
+vertex 1118.81 358.647 54
+endloop
+endfacet
+facet normal 0 0 1502.69
+outer loop
+vertex 1044.87 330.209 54
+vertex 1051.68 312.505 54
+vertex 1125.62 340.943 54
+endloop
+endfacet
+facet normal 0 0 -2101.83
+outer loop
+vertex 1196.43 725.739 1
+vertex 1223.28 674.699 1
+vertex 1191.03 657.731 1
+endloop
+endfacet
+facet normal 0 0 -2101.82
+outer loop
+vertex 1164.18 708.771 1
+vertex 1196.43 725.739 1
+vertex 1191.03 657.731 1
+endloop
+endfacet
+facet normal -255.201 -134.254 0
+outer loop
+vertex 1164.18 708.771 1
+vertex 1191.03 657.731 6
+vertex 1164.18 708.771 6
+endloop
+endfacet
+facet normal -255.201 -134.254 0
+outer loop
+vertex 1164.18 708.771 1
+vertex 1191.03 657.731 1
+vertex 1191.03 657.731 6
+endloop
+endfacet
+facet normal 84.8383 -161.268 0
+outer loop
+vertex 1191.03 657.731 1
+vertex 1223.28 674.699 6
+vertex 1191.03 657.731 6
+endloop
+endfacet
+facet normal 84.8383 -161.268 0
+outer loop
+vertex 1191.03 657.731 1
+vertex 1223.28 674.699 1
+vertex 1223.28 674.699 6
+endloop
+endfacet
+facet normal 255.201 134.254 0
+outer loop
+vertex 1223.28 674.699 1
+vertex 1196.43 725.739 6
+vertex 1223.28 674.699 6
+endloop
+endfacet
+facet normal 255.201 134.254 0
+outer loop
+vertex 1223.28 674.699 1
+vertex 1196.43 725.739 1
+vertex 1196.43 725.739 6
+endloop
+endfacet
+facet normal -84.8383 161.268 0
+outer loop
+vertex 1196.43 725.739 1
+vertex 1164.18 708.771 6
+vertex 1196.43 725.739 6
+endloop
+endfacet
+facet normal -84.8383 161.268 0
+outer loop
+vertex 1196.43 725.739 1
+vertex 1164.18 708.771 1
+vertex 1164.18 708.771 6
+endloop
+endfacet
+facet normal 0 0 2101.83
+outer loop
+vertex 1191.03 657.731 6
+vertex 1223.28 674.699 6
+vertex 1196.43 725.739 6
+endloop
+endfacet
+facet normal 0 0 2101.82
+outer loop
+vertex 1164.18 708.771 6
+vertex 1191.03 657.731 6
+vertex 1196.43 725.739 6
+endloop
+endfacet
+facet normal 0 0 -7088.21
+outer loop
+vertex 1244.01 633.72 1
+vertex 1283.49 543.151 1
+vertex 1217.72 514.484 1
+endloop
+endfacet
+facet normal 0 0 -7088.21
+outer loop
+vertex 1178.24 605.052 1
+vertex 1244.01 633.72 1
+vertex 1217.72 514.484 1
+endloop
+endfacet
+facet normal -5705.79 -2487.14 0
+outer loop
+vertex 1178.24 605.052 1
+vertex 1217.72 514.484 64
+vertex 1178.24 605.052 64
+endloop
+endfacet
+facet normal -5705.79 -2487.14 0
+outer loop
+vertex 1178.24 605.052 1
+vertex 1217.72 514.484 1
+vertex 1217.72 514.484 64
+endloop
+endfacet
+facet normal 1806.08 -4143.36 0
+outer loop
+vertex 1217.72 514.484 1
+vertex 1283.49 543.151 64
+vertex 1217.72 514.484 64
+endloop
+endfacet
+facet normal 1806.08 -4143.36 0
+outer loop
+vertex 1217.72 514.484 1
+vertex 1283.49 543.151 1
+vertex 1283.49 543.151 64
+endloop
+endfacet
+facet normal 5705.79 2487.14 0
+outer loop
+vertex 1283.49 543.151 1
+vertex 1244.01 633.72 64
+vertex 1283.49 543.151 64
+endloop
+endfacet
+facet normal 5705.79 2487.14 0
+outer loop
+vertex 1283.49 543.151 1
+vertex 1244.01 633.72 1
+vertex 1244.01 633.72 64
+endloop
+endfacet
+facet normal -1806.08 4143.36 0
+outer loop
+vertex 1244.01 633.72 1
+vertex 1178.24 605.052 64
+vertex 1244.01 633.72 64
+endloop
+endfacet
+facet normal -1806.08 4143.36 0
+outer loop
+vertex 1244.01 633.72 1
+vertex 1178.24 605.052 1
+vertex 1178.24 605.052 64
+endloop
+endfacet
+facet normal 0 0 7088.21
+outer loop
+vertex 1217.72 514.484 64
+vertex 1283.49 543.151 64
+vertex 1244.01 633.72 64
+endloop
+endfacet
+facet normal 0 0 7088.21
+outer loop
+vertex 1178.24 605.052 64
+vertex 1217.72 514.484 64
+vertex 1244.01 633.72 64
+endloop
+endfacet
+facet normal 0 0 -7524.07
+outer loop
+vertex 504.927 876.037 1
+vertex 624.199 838.733 1
+vertex 530.635 804.913 1
+endloop
+endfacet
+facet normal 0 0 -7524.07
+outer loop
+vertex 504.927 876.037 1
+vertex 598.491 909.857 1
+vertex 624.199 838.733 1
+endloop
+endfacet
+facet normal -5547.66 -2005.26 0
+outer loop
+vertex 504.927 876.037 1
+vertex 530.635 804.913 79
+vertex 504.927 876.037 79
+endloop
+endfacet
+facet normal -5547.66 -2005.26 0
+outer loop
+vertex 504.927 876.037 1
+vertex 530.635 804.913 1
+vertex 530.635 804.913 79
+endloop
+endfacet
+facet normal 2637.92 -7297.98 0
+outer loop
+vertex 530.635 804.913 1
+vertex 624.199 838.733 79
+vertex 530.635 804.913 79
+endloop
+endfacet
+facet normal 2637.92 -7297.98 0
+outer loop
+vertex 530.635 804.913 1
+vertex 624.199 838.733 1
+vertex 624.199 838.733 79
+endloop
+endfacet
+facet normal 5547.66 2005.25 0
+outer loop
+vertex 624.199 838.733 1
+vertex 598.491 909.857 79
+vertex 624.199 838.733 79
+endloop
+endfacet
+facet normal 5547.66 2005.25 0
+outer loop
+vertex 624.199 838.733 1
+vertex 598.491 909.857 1
+vertex 598.491 909.857 79
+endloop
+endfacet
+facet normal -2637.92 7297.98 0
+outer loop
+vertex 598.491 909.857 1
+vertex 504.927 876.037 79
+vertex 598.491 909.857 79
+endloop
+endfacet
+facet normal -2637.92 7297.98 0
+outer loop
+vertex 598.491 909.857 1
+vertex 504.927 876.037 1
+vertex 504.927 876.037 79
+endloop
+endfacet
+facet normal 0 0 7524.07
+outer loop
+vertex 504.927 876.037 79
+vertex 624.199 838.733 79
+vertex 598.491 909.857 79
+endloop
+endfacet
+facet normal 0 0 7524.07
+outer loop
+vertex 504.927 876.037 79
+vertex 530.635 804.913 79
+vertex 624.199 838.733 79
+endloop
+endfacet
+facet normal 0 0 -25906
+outer loop
+vertex 800.951 1678.97 1
+vertex 848.275 1561.19 1
+vertex 658.892 1485.1 1
+endloop
+endfacet
+facet normal 0 0 -25906
+outer loop
+vertex 611.568 1602.87 1
+vertex 800.951 1678.97 1
+vertex 658.892 1485.1 1
+endloop
+endfacet
+facet normal -4593.26 -1845.63 0
+outer loop
+vertex 611.568 1602.87 1
+vertex 658.892 1485.1 40
+vertex 611.568 1602.87 40
+endloop
+endfacet
+facet normal -4593.26 -1845.63 0
+outer loop
+vertex 611.568 1602.87 1
+vertex 658.892 1485.1 1
+vertex 658.892 1485.1 40
+endloop
+endfacet
+facet normal 2967.78 -7385.96 0
+outer loop
+vertex 658.892 1485.1 1
+vertex 848.275 1561.19 40
+vertex 658.892 1485.1 40
+endloop
+endfacet
+facet normal 2967.78 -7385.96 0
+outer loop
+vertex 658.892 1485.1 1
+vertex 848.275 1561.19 1
+vertex 848.275 1561.19 40
+endloop
+endfacet
+facet normal 4593.25 1845.63 0
+outer loop
+vertex 848.275 1561.19 1
+vertex 800.951 1678.97 40
+vertex 848.275 1561.19 40
+endloop
+endfacet
+facet normal 4593.25 1845.63 0
+outer loop
+vertex 848.275 1561.19 1
+vertex 800.951 1678.97 1
+vertex 800.951 1678.97 40
+endloop
+endfacet
+facet normal -2967.77 7385.96 0
+outer loop
+vertex 800.951 1678.97 1
+vertex 611.568 1602.87 40
+vertex 800.951 1678.97 40
+endloop
+endfacet
+facet normal -2967.77 7385.96 0
+outer loop
+vertex 800.951 1678.97 1
+vertex 611.568 1602.87 1
+vertex 611.568 1602.87 40
+endloop
+endfacet
+facet normal 0 0 25906
+outer loop
+vertex 658.892 1485.1 40
+vertex 848.275 1561.19 40
+vertex 800.951 1678.97 40
+endloop
+endfacet
+facet normal 0 0 25906
+outer loop
+vertex 611.568 1602.87 40
+vertex 658.892 1485.1 40
+vertex 800.951 1678.97 40
+endloop
+endfacet
+facet normal 0 0 -32235.5
+outer loop
+vertex 1859.67 1056.18 1
+vertex 2037 748.191 1
+vertex 1958.39 702.933 1
+endloop
+endfacet
+facet normal 0 0 -32235.5
+outer loop
+vertex 1781.07 1010.92 1
+vertex 1859.67 1056.18 1
+vertex 1958.39 702.933 1
+endloop
+endfacet
+facet normal -19403.4 -11171.6 0
+outer loop
+vertex 1781.07 1010.92 1
+vertex 1958.39 702.933 64
+vertex 1781.07 1010.92 64
+endloop
+endfacet
+facet normal -19403.4 -11171.6 0
+outer loop
+vertex 1781.07 1010.92 1
+vertex 1958.39 702.933 1
+vertex 1958.39 702.933 64
+endloop
+endfacet
+facet normal 2851.26 -4952.19 0
+outer loop
+vertex 1958.39 702.933 1
+vertex 2037 748.191 64
+vertex 1958.39 702.933 64
+endloop
+endfacet
+facet normal 2851.26 -4952.19 0
+outer loop
+vertex 1958.39 702.933 1
+vertex 2037 748.191 1
+vertex 2037 748.191 64
+endloop
+endfacet
+facet normal 19403.4 11171.6 0
+outer loop
+vertex 2037 748.191 1
+vertex 1859.67 1056.18 64
+vertex 2037 748.191 64
+endloop
+endfacet
+facet normal 19403.4 11171.6 0
+outer loop
+vertex 2037 748.191 1
+vertex 1859.67 1056.18 1
+vertex 1859.67 1056.18 64
+endloop
+endfacet
+facet normal -2851.26 4952.19 0
+outer loop
+vertex 1859.67 1056.18 1
+vertex 1781.07 1010.92 64
+vertex 1859.67 1056.18 64
+endloop
+endfacet
+facet normal -2851.26 4952.19 0
+outer loop
+vertex 1859.67 1056.18 1
+vertex 1781.07 1010.92 1
+vertex 1781.07 1010.92 64
+endloop
+endfacet
+facet normal 0 0 32235.5
+outer loop
+vertex 1958.39 702.933 64
+vertex 2037 748.191 64
+vertex 1859.67 1056.18 64
+endloop
+endfacet
+facet normal 0 0 32235.5
+outer loop
+vertex 1781.07 1010.92 64
+vertex 1958.39 702.933 64
+vertex 1859.67 1056.18 64
+endloop
+endfacet
+facet normal 0 0 -15750.1
+outer loop
+vertex 1661.65 949.98 1
+vertex 1696 883.145 1
+vertex 1509.58 787.338 1
+endloop
+endfacet
+facet normal 0 0 -15750.1
+outer loop
+vertex 1475.23 854.173 1
+vertex 1661.65 949.98 1
+vertex 1509.58 787.338 1
+endloop
+endfacet
+facet normal -7084.52 -3641.03 0
+outer loop
+vertex 1475.23 854.173 1
+vertex 1509.58 787.338 107
+vertex 1475.23 854.173 107
+endloop
+endfacet
+facet normal -7084.52 -3641.03 0
+outer loop
+vertex 1475.23 854.173 1
+vertex 1509.58 787.338 1
+vertex 1509.58 787.338 107
+endloop
+endfacet
+facet normal 10155.6 -19760.2 0
+outer loop
+vertex 1509.58 787.338 1
+vertex 1696 883.145 107
+vertex 1509.58 787.338 107
+endloop
+endfacet
+facet normal 10155.6 -19760.2 0
+outer loop
+vertex 1509.58 787.338 1
+vertex 1696 883.145 1
+vertex 1696 883.145 107
+endloop
+endfacet
+facet normal 7084.52 3641.02 0
+outer loop
+vertex 1696 883.145 1
+vertex 1661.65 949.98 107
+vertex 1696 883.145 107
+endloop
+endfacet
+facet normal 7084.52 3641.02 0
+outer loop
+vertex 1696 883.145 1
+vertex 1661.65 949.98 1
+vertex 1661.65 949.98 107
+endloop
+endfacet
+facet normal -10155.6 19760.2 0
+outer loop
+vertex 1661.65 949.98 1
+vertex 1475.23 854.173 107
+vertex 1661.65 949.98 107
+endloop
+endfacet
+facet normal -10155.6 19760.2 0
+outer loop
+vertex 1661.65 949.98 1
+vertex 1475.23 854.173 1
+vertex 1475.23 854.173 107
+endloop
+endfacet
+facet normal 0 0 15750.1
+outer loop
+vertex 1509.58 787.338 107
+vertex 1696 883.145 107
+vertex 1661.65 949.98 107
+endloop
+endfacet
+facet normal 0 0 15750.1
+outer loop
+vertex 1475.23 854.173 107
+vertex 1509.58 787.338 107
+vertex 1661.65 949.98 107
+endloop
+endfacet
+facet normal 0 0 -4820.5
+outer loop
+vertex 1164.32 780.285 1
+vertex 1176.15 741.894 1
+vertex 1061.48 706.55 1
+endloop
+endfacet
+facet normal 0 0 -4820.48
+outer loop
+vertex 1049.64 744.941 1
+vertex 1164.32 780.285 1
+vertex 1061.48 706.55 1
+endloop
+endfacet
+facet normal -4299.72 -1325.27 0
+outer loop
+vertex 1049.64 744.941 1
+vertex 1061.48 706.55 113
+vertex 1049.64 744.941 113
+endloop
+endfacet
+facet normal -4299.72 -1325.27 0
+outer loop
+vertex 1049.64 744.941 1
+vertex 1061.48 706.55 1
+vertex 1061.48 706.55 113
+endloop
+endfacet
+facet normal 3958.55 -12843.2 0
+outer loop
+vertex 1061.48 706.55 1
+vertex 1176.15 741.894 113
+vertex 1061.48 706.55 113
+endloop
+endfacet
+facet normal 3958.55 -12843.2 0
+outer loop
+vertex 1061.48 706.55 1
+vertex 1176.15 741.894 1
+vertex 1176.15 741.894 113
+endloop
+endfacet
+facet normal 4299.73 1325.28 0
+outer loop
+vertex 1176.15 741.894 1
+vertex 1164.32 780.285 113
+vertex 1176.15 741.894 113
+endloop
+endfacet
+facet normal 4299.73 1325.28 0
+outer loop
+vertex 1176.15 741.894 1
+vertex 1164.32 780.285 1
+vertex 1164.32 780.285 113
+endloop
+endfacet
+facet normal -3958.56 12843.1 0
+outer loop
+vertex 1164.32 780.285 1
+vertex 1049.64 744.941 113
+vertex 1164.32 780.285 113
+endloop
+endfacet
+facet normal -3958.56 12843.1 0
+outer loop
+vertex 1164.32 780.285 1
+vertex 1049.64 744.941 1
+vertex 1049.64 744.941 113
+endloop
+endfacet
+facet normal 0 0 4820.5
+outer loop
+vertex 1061.48 706.55 113
+vertex 1176.15 741.894 113
+vertex 1164.32 780.285 113
+endloop
+endfacet
+facet normal 0 0 4820.48
+outer loop
+vertex 1049.64 744.941 113
+vertex 1061.48 706.55 113
+vertex 1164.32 780.285 113
+endloop
+endfacet
+facet normal 0 0 -15498.9
+outer loop
+vertex 435.384 969.055 1
+vertex 524.605 796.208 1
+vertex 453.801 759.661 1
+endloop
+endfacet
+facet normal 0 0 -15498.9
+outer loop
+vertex 364.58 932.507 1
+vertex 435.384 969.055 1
+vertex 453.801 759.661 1
+endloop
+endfacet
+facet normal -31285.1 -16149 0
+outer loop
+vertex 364.58 932.507 1
+vertex 453.801 759.661 182
+vertex 364.58 932.507 182
+endloop
+endfacet
+facet normal -31285.1 -16149 0
+outer loop
+vertex 364.58 932.507 1
+vertex 453.801 759.661 1
+vertex 453.801 759.661 182
+endloop
+endfacet
+facet normal 6615.15 -12815.4 0
+outer loop
+vertex 453.801 759.661 1
+vertex 524.605 796.208 182
+vertex 453.801 759.661 182
+endloop
+endfacet
+facet normal 6615.15 -12815.4 0
+outer loop
+vertex 453.801 759.661 1
+vertex 524.605 796.208 1
+vertex 524.605 796.208 182
+endloop
+endfacet
+facet normal 31285.2 16149 0
+outer loop
+vertex 524.605 796.208 1
+vertex 435.384 969.055 182
+vertex 524.605 796.208 182
+endloop
+endfacet
+facet normal 31285.2 16149 0
+outer loop
+vertex 524.605 796.208 1
+vertex 435.384 969.055 1
+vertex 435.384 969.055 182
+endloop
+endfacet
+facet normal -6615.16 12815.4 0
+outer loop
+vertex 435.384 969.055 1
+vertex 364.58 932.507 182
+vertex 435.384 969.055 182
+endloop
+endfacet
+facet normal -6615.16 12815.4 0
+outer loop
+vertex 435.384 969.055 1
+vertex 364.58 932.507 1
+vertex 364.58 932.507 182
+endloop
+endfacet
+facet normal 0 0 15498.9
+outer loop
+vertex 453.801 759.661 182
+vertex 524.605 796.208 182
+vertex 435.384 969.055 182
+endloop
+endfacet
+facet normal 0 0 15498.9
+outer loop
+vertex 364.58 932.507 182
+vertex 453.801 759.661 182
+vertex 435.384 969.055 182
+endloop
+endfacet
+facet normal 0 0 -3043.88
+outer loop
+vertex 595.551 64.6985 1
+vertex 606.929 34.7567 1
+vertex 518.097 1 1
+endloop
+endfacet
+facet normal 0 0 -3043.88
+outer loop
+vertex 506.719 30.9419 1
+vertex 595.551 64.6985 1
+vertex 518.097 1 1
+endloop
+endfacet
+facet normal -2844.48 -1080.92 0
+outer loop
+vertex 506.719 30.9419 1
+vertex 518.097 1 96
+vertex 506.719 30.9419 96
+endloop
+endfacet
+facet normal -2844.48 -1080.92 0
+outer loop
+vertex 506.719 30.9419 1
+vertex 518.097 1 1
+vertex 518.097 1 96
+endloop
+endfacet
+facet normal 3206.88 -8439.05 0
+outer loop
+vertex 518.097 1 1
+vertex 606.929 34.7567 96
+vertex 518.097 1 96
+endloop
+endfacet
+facet normal 3206.88 -8439.05 0
+outer loop
+vertex 518.097 1 1
+vertex 606.929 34.7567 1
+vertex 606.929 34.7567 96
+endloop
+endfacet
+facet normal 2844.48 1080.91 0
+outer loop
+vertex 606.929 34.7567 1
+vertex 595.551 64.6985 96
+vertex 606.929 34.7567 96
+endloop
+endfacet
+facet normal 2844.48 1080.91 0
+outer loop
+vertex 606.929 34.7567 1
+vertex 595.551 64.6985 1
+vertex 595.551 64.6985 96
+endloop
+endfacet
+facet normal -3206.88 8439.05 0
+outer loop
+vertex 595.551 64.6985 1
+vertex 506.719 30.9419 96
+vertex 595.551 64.6985 96
+endloop
+endfacet
+facet normal -3206.88 8439.05 0
+outer loop
+vertex 595.551 64.6985 1
+vertex 506.719 30.9419 1
+vertex 506.719 30.9419 96
+endloop
+endfacet
+facet normal 0 0 3043.88
+outer loop
+vertex 518.097 1 96
+vertex 606.929 34.7567 96
+vertex 595.551 64.6985 96
+endloop
+endfacet
+facet normal 0 0 3043.88
+outer loop
+vertex 506.719 30.9419 96
+vertex 518.097 1 96
+vertex 595.551 64.6985 96
+endloop
+endfacet
+facet normal 0 0 -31186.7
+outer loop
+vertex 713.155 369.583 1
+vertex 744.342 283.351 1
+vertex 424.516 167.684 1
+endloop
+endfacet
+facet normal 0 0 -31186.7
+outer loop
+vertex 393.329 253.917 1
+vertex 713.155 369.583 1
+vertex 424.516 167.684 1
+endloop
+endfacet
+facet normal -3621.77 -1309.84 0
+outer loop
+vertex 393.329 253.917 1
+vertex 424.516 167.684 43
+vertex 393.329 253.917 43
+endloop
+endfacet
+facet normal -3621.77 -1309.84 0
+outer loop
+vertex 393.329 253.917 1
+vertex 424.516 167.684 1
+vertex 424.516 167.684 43
+endloop
+endfacet
+facet normal 4858.01 -13432.7 0
+outer loop
+vertex 424.516 167.684 1
+vertex 744.342 283.351 43
+vertex 424.516 167.684 43
+endloop
+endfacet
+facet normal 4858.01 -13432.7 0
+outer loop
+vertex 424.516 167.684 1
+vertex 744.342 283.351 1
+vertex 744.342 283.351 43
+endloop
+endfacet
+facet normal 3621.77 1309.84 0
+outer loop
+vertex 744.342 283.351 1
+vertex 713.155 369.583 43
+vertex 744.342 283.351 43
+endloop
+endfacet
+facet normal 3621.77 1309.84 0
+outer loop
+vertex 744.342 283.351 1
+vertex 713.155 369.583 1
+vertex 713.155 369.583 43
+endloop
+endfacet
+facet normal -4858.01 13432.7 0
+outer loop
+vertex 713.155 369.583 1
+vertex 393.329 253.917 43
+vertex 713.155 369.583 43
+endloop
+endfacet
+facet normal -4858.01 13432.7 0
+outer loop
+vertex 713.155 369.583 1
+vertex 393.329 253.917 1
+vertex 393.329 253.917 43
+endloop
+endfacet
+facet normal 0 0 31186.7
+outer loop
+vertex 424.516 167.684 43
+vertex 744.342 283.351 43
+vertex 713.155 369.583 43
+endloop
+endfacet
+facet normal 0 0 31186.7
+outer loop
+vertex 393.329 253.917 43
+vertex 424.516 167.684 43
+vertex 713.155 369.583 43
+endloop
+endfacet
+facet normal 0 0 -3077.44
+outer loop
+vertex 757.355 892.363 1
+vertex 848.744 889.564 1
+vertex 771.097 858.268 1
+endloop
+endfacet
+facet normal 0 0 -3077.44
+outer loop
+vertex 757.355 892.363 1
+vertex 835.002 923.659 1
+vertex 848.744 889.564 1
+endloop
+endfacet
+facet normal -2182.07 -879.488 0
+outer loop
+vertex 757.355 892.363 1
+vertex 771.097 858.268 65
+vertex 757.355 892.363 65
+endloop
+endfacet
+facet normal -2182.07 -879.488 0
+outer loop
+vertex 757.355 892.363 1
+vertex 771.097 858.268 1
+vertex 771.097 858.268 65
+endloop
+endfacet
+facet normal 2002.94 -4969.42 0
+outer loop
+vertex 771.097 858.268 1
+vertex 848.744 889.564 65
+vertex 771.097 858.268 65
+endloop
+endfacet
+facet normal 2002.94 -4969.42 0
+outer loop
+vertex 771.097 858.268 1
+vertex 848.744 889.564 1
+vertex 848.744 889.564 65
+endloop
+endfacet
+facet normal 2182.07 879.488 0
+outer loop
+vertex 848.744 889.564 1
+vertex 835.002 923.659 65
+vertex 848.744 889.564 65
+endloop
+endfacet
+facet normal 2182.07 879.488 0
+outer loop
+vertex 848.744 889.564 1
+vertex 835.002 923.659 1
+vertex 835.002 923.659 65
+endloop
+endfacet
+facet normal -2002.94 4969.42 0
+outer loop
+vertex 835.002 923.659 1
+vertex 757.355 892.363 65
+vertex 835.002 923.659 65
+endloop
+endfacet
+facet normal -2002.94 4969.42 0
+outer loop
+vertex 835.002 923.659 1
+vertex 757.355 892.363 1
+vertex 757.355 892.363 65
+endloop
+endfacet
+facet normal 0 0 3077.44
+outer loop
+vertex 757.355 892.363 65
+vertex 848.744 889.564 65
+vertex 835.002 923.659 65
+endloop
+endfacet
+facet normal 0 0 3077.44
+outer loop
+vertex 757.355 892.363 65
+vertex 771.097 858.268 65
+vertex 848.744 889.564 65
+endloop
+endfacet
+facet normal 0 0 -11473.4
+outer loop
+vertex 778.823 1085.78 1
+vertex 820.378 989.185 1
+vertex 720.149 946.067 1
+endloop
+endfacet
+facet normal 0 0 -11473.4
+outer loop
+vertex 678.595 1042.66 1
+vertex 778.823 1085.78 1
+vertex 720.149 946.067 1
+endloop
+endfacet
+facet normal -6278.72 -2701.06 0
+outer loop
+vertex 678.595 1042.66 1
+vertex 720.149 946.067 66
+vertex 678.595 1042.66 66
+endloop
+endfacet
+facet normal -6278.72 -2701.06 0
+outer loop
+vertex 678.595 1042.66 1
+vertex 720.149 946.067 1
+vertex 720.149 946.067 66
+endloop
+endfacet
+facet normal 2802.65 -6514.86 0
+outer loop
+vertex 720.149 946.067 1
+vertex 820.378 989.185 66
+vertex 720.149 946.067 66
+endloop
+endfacet
+facet normal 2802.65 -6514.86 0
+outer loop
+vertex 720.149 946.067 1
+vertex 820.378 989.185 1
+vertex 820.378 989.185 66
+endloop
+endfacet
+facet normal 6278.72 2701.06 0
+outer loop
+vertex 820.378 989.185 1
+vertex 778.823 1085.78 66
+vertex 820.378 989.185 66
+endloop
+endfacet
+facet normal 6278.72 2701.06 0
+outer loop
+vertex 820.378 989.185 1
+vertex 778.823 1085.78 1
+vertex 778.823 1085.78 66
+endloop
+endfacet
+facet normal -2802.65 6514.86 0
+outer loop
+vertex 778.823 1085.78 1
+vertex 678.595 1042.66 66
+vertex 778.823 1085.78 66
+endloop
+endfacet
+facet normal -2802.65 6514.86 0
+outer loop
+vertex 778.823 1085.78 1
+vertex 678.595 1042.66 1
+vertex 678.595 1042.66 66
+endloop
+endfacet
+facet normal 0 0 11473.4
+outer loop
+vertex 720.149 946.067 66
+vertex 820.378 989.185 66
+vertex 778.823 1085.78 66
+endloop
+endfacet
+facet normal 0 0 11473.4
+outer loop
+vertex 678.595 1042.66 66
+vertex 720.149 946.067 66
+vertex 778.823 1085.78 66
+endloop
+endfacet
+facet normal 0 0 -8280.24
+outer loop
+vertex 370.896 1016.21 1
+vertex 512.808 999.114 1
+vertex 393.364 955.159 1
+endloop
+endfacet
+facet normal 0 0 -8280.25
+outer loop
+vertex 370.896 1016.21 1
+vertex 490.341 1060.17 1
+vertex 512.808 999.114 1
+endloop
+endfacet
+facet normal -3846.44 -1415.48 0
+outer loop
+vertex 370.896 1016.21 1
+vertex 393.364 955.159 64
+vertex 370.896 1016.21 64
+endloop
+endfacet
+facet normal -3846.44 -1415.48 0
+outer loop
+vertex 370.896 1016.21 1
+vertex 393.364 955.159 1
+vertex 393.364 955.159 64
+endloop
+endfacet
+facet normal 2769.17 -7525.03 0
+outer loop
+vertex 393.364 955.159 1
+vertex 512.808 999.114 64
+vertex 393.364 955.159 64
+endloop
+endfacet
+facet normal 2769.17 -7525.03 0
+outer loop
+vertex 393.364 955.159 1
+vertex 512.808 999.114 1
+vertex 512.808 999.114 64
+endloop
+endfacet
+facet normal 3846.45 1415.48 0
+outer loop
+vertex 512.808 999.114 1
+vertex 490.341 1060.17 64
+vertex 512.808 999.114 64
+endloop
+endfacet
+facet normal 3846.45 1415.48 0
+outer loop
+vertex 512.808 999.114 1
+vertex 490.341 1060.17 1
+vertex 490.341 1060.17 64
+endloop
+endfacet
+facet normal -2769.18 7525.03 0
+outer loop
+vertex 490.341 1060.17 1
+vertex 370.896 1016.21 64
+vertex 490.341 1060.17 64
+endloop
+endfacet
+facet normal -2769.18 7525.03 0
+outer loop
+vertex 490.341 1060.17 1
+vertex 370.896 1016.21 1
+vertex 370.896 1016.21 64
+endloop
+endfacet
+facet normal 0 0 8280.25
+outer loop
+vertex 370.896 1016.21 64
+vertex 512.808 999.114 64
+vertex 490.341 1060.17 64
+endloop
+endfacet
+facet normal 0 0 8280.24
+outer loop
+vertex 370.896 1016.21 64
+vertex 393.364 955.159 64
+vertex 512.808 999.114 64
+endloop
+endfacet
+facet normal 0 0 -7319.98
+outer loop
+vertex 343.22 1075.63 1
+vertex 486.707 1064.64 1
+vertex 360.336 1023.3 1
+endloop
+endfacet
+facet normal 0 0 -7319.98
+outer loop
+vertex 343.22 1075.63 1
+vertex 469.591 1116.96 1
+vertex 486.707 1064.64 1
+endloop
+endfacet
+facet normal -3558.16 -1163.89 0
+outer loop
+vertex 343.22 1075.63 1
+vertex 360.336 1023.3 69
+vertex 343.22 1075.63 69
+endloop
+endfacet
+facet normal -3558.16 -1163.89 0
+outer loop
+vertex 343.22 1075.63 1
+vertex 360.336 1023.3 1
+vertex 360.336 1023.3 69
+endloop
+endfacet
+facet normal 2810.87 -8593.22 0
+outer loop
+vertex 360.336 1023.3 1
+vertex 486.707 1064.64 69
+vertex 360.336 1023.3 69
+endloop
+endfacet
+facet normal 2810.87 -8593.22 0
+outer loop
+vertex 360.336 1023.3 1
+vertex 486.707 1064.64 1
+vertex 486.707 1064.64 69
+endloop
+endfacet
+facet normal 3558.16 1163.89 0
+outer loop
+vertex 486.707 1064.64 1
+vertex 469.591 1116.96 69
+vertex 486.707 1064.64 69
+endloop
+endfacet
+facet normal 3558.16 1163.89 0
+outer loop
+vertex 486.707 1064.64 1
+vertex 469.591 1116.96 1
+vertex 469.591 1116.96 69
+endloop
+endfacet
+facet normal -2810.87 8593.22 0
+outer loop
+vertex 469.591 1116.96 1
+vertex 343.22 1075.63 69
+vertex 469.591 1116.96 69
+endloop
+endfacet
+facet normal -2810.87 8593.22 0
+outer loop
+vertex 469.591 1116.96 1
+vertex 343.22 1075.63 1
+vertex 343.22 1075.63 69
+endloop
+endfacet
+facet normal 0 0 7319.98
+outer loop
+vertex 343.22 1075.63 69
+vertex 486.707 1064.64 69
+vertex 469.591 1116.96 69
+endloop
+endfacet
+facet normal 0 0 7319.98
+outer loop
+vertex 343.22 1075.63 69
+vertex 360.336 1023.3 69
+vertex 486.707 1064.64 69
+endloop
+endfacet
+facet normal 0 0 -6221.86
+outer loop
+vertex 435.506 1168.45 1
+vertex 452.959 1123.07 1
+vertex 333.52 1077.13 1
+endloop
+endfacet
+facet normal 0 0 -6221.85
+outer loop
+vertex 316.066 1122.51 1
+vertex 435.506 1168.45 1
+vertex 333.52 1077.13 1
+endloop
+endfacet
+facet normal -952.965 -366.526 0
+outer loop
+vertex 316.066 1122.51 1
+vertex 333.52 1077.13 22
+vertex 316.066 1122.51 22
+endloop
+endfacet
+facet normal -952.965 -366.526 0
+outer loop
+vertex 316.066 1122.51 1
+vertex 333.52 1077.13 1
+vertex 333.52 1077.13 22
+endloop
+endfacet
+facet normal 964.7 -2508.22 0
+outer loop
+vertex 333.52 1077.13 1
+vertex 452.959 1123.07 22
+vertex 333.52 1077.13 22
+endloop
+endfacet
+facet normal 964.7 -2508.22 0
+outer loop
+vertex 333.52 1077.13 1
+vertex 452.959 1123.07 1
+vertex 452.959 1123.07 22
+endloop
+endfacet
+facet normal 952.967 366.526 0
+outer loop
+vertex 452.959 1123.07 1
+vertex 435.506 1168.45 22
+vertex 452.959 1123.07 22
+endloop
+endfacet
+facet normal 952.967 366.526 0
+outer loop
+vertex 452.959 1123.07 1
+vertex 435.506 1168.45 1
+vertex 435.506 1168.45 22
+endloop
+endfacet
+facet normal -964.703 2508.22 0
+outer loop
+vertex 435.506 1168.45 1
+vertex 316.066 1122.51 22
+vertex 435.506 1168.45 22
+endloop
+endfacet
+facet normal -964.703 2508.22 0
+outer loop
+vertex 435.506 1168.45 1
+vertex 316.066 1122.51 1
+vertex 316.066 1122.51 22
+endloop
+endfacet
+facet normal 0 0 6221.86
+outer loop
+vertex 333.52 1077.13 22
+vertex 452.959 1123.07 22
+vertex 435.506 1168.45 22
+endloop
+endfacet
+facet normal 0 0 6221.85
+outer loop
+vertex 316.066 1122.51 22
+vertex 333.52 1077.13 22
+vertex 435.506 1168.45 22
+endloop
+endfacet
+facet normal 0 0 -4100.92
+outer loop
+vertex 293.685 1170.58 1
+vertex 406.102 1169.26 1
+vertex 306.7 1133.95 1
+endloop
+endfacet
+facet normal 0 0 -4100.92
+outer loop
+vertex 293.685 1170.58 1
+vertex 393.086 1205.9 1
+vertex 406.102 1169.26 1
+endloop
+endfacet
+facet normal -989.056 -351.418 0
+outer loop
+vertex 293.685 1170.58 1
+vertex 306.7 1133.95 28
+vertex 293.685 1170.58 28
+endloop
+endfacet
+facet normal -989.056 -351.418 0
+outer loop
+vertex 293.685 1170.58 1
+vertex 306.7 1133.95 1
+vertex 306.7 1133.95 28
+endloop
+endfacet
+facet normal 953.586 -2683.84 0
+outer loop
+vertex 306.7 1133.95 1
+vertex 406.102 1169.26 28
+vertex 306.7 1133.95 28
+endloop
+endfacet
+facet normal 953.586 -2683.84 0
+outer loop
+vertex 306.7 1133.95 1
+vertex 406.102 1169.26 1
+vertex 406.102 1169.26 28
+endloop
+endfacet
+facet normal 989.056 351.419 0
+outer loop
+vertex 406.102 1169.26 1
+vertex 393.086 1205.9 28
+vertex 406.102 1169.26 28
+endloop
+endfacet
+facet normal 989.056 351.419 0
+outer loop
+vertex 406.102 1169.26 1
+vertex 393.086 1205.9 1
+vertex 393.086 1205.9 28
+endloop
+endfacet
+facet normal -953.586 2683.84 0
+outer loop
+vertex 393.086 1205.9 1
+vertex 293.685 1170.58 28
+vertex 393.086 1205.9 28
+endloop
+endfacet
+facet normal -953.586 2683.84 0
+outer loop
+vertex 393.086 1205.9 1
+vertex 293.685 1170.58 1
+vertex 293.685 1170.58 28
+endloop
+endfacet
+facet normal 0 0 4100.92
+outer loop
+vertex 293.685 1170.58 28
+vertex 406.102 1169.26 28
+vertex 393.086 1205.9 28
+endloop
+endfacet
+facet normal 0 0 4100.92
+outer loop
+vertex 293.685 1170.58 28
+vertex 306.7 1133.95 28
+vertex 406.102 1169.26 28
+endloop
+endfacet
+facet normal 0 0 -8882.31
+outer loop
+vertex 167.99 1401.04 1
+vertex 349.249 1417.48 1
+vertex 186.535 1353.72 1
+endloop
+endfacet
+facet normal 0 0 -8882.29
+outer loop
+vertex 167.99 1401.04 1
+vertex 330.703 1464.81 1
+vertex 349.249 1417.48 1
+endloop
+endfacet
+facet normal -5157.95 -2021.43 0
+outer loop
+vertex 167.99 1401.04 1
+vertex 186.535 1353.72 110
+vertex 167.99 1401.04 110
+endloop
+endfacet
+facet normal -5157.95 -2021.43 0
+outer loop
+vertex 167.99 1401.04 1
+vertex 186.535 1353.72 1
+vertex 186.535 1353.72 110
+endloop
+endfacet
+facet normal 6950.77 -17735.8 0
+outer loop
+vertex 186.535 1353.72 1
+vertex 349.249 1417.48 110
+vertex 186.535 1353.72 110
+endloop
+endfacet
+facet normal 6950.77 -17735.8 0
+outer loop
+vertex 186.535 1353.72 1
+vertex 349.249 1417.48 1
+vertex 349.249 1417.48 110
+endloop
+endfacet
+facet normal 5157.94 2021.43 0
+outer loop
+vertex 349.249 1417.48 1
+vertex 330.703 1464.81 110
+vertex 349.249 1417.48 110
+endloop
+endfacet
+facet normal 5157.94 2021.43 0
+outer loop
+vertex 349.249 1417.48 1
+vertex 330.703 1464.81 1
+vertex 330.703 1464.81 110
+endloop
+endfacet
+facet normal -6950.76 17735.8 0
+outer loop
+vertex 330.703 1464.81 1
+vertex 167.99 1401.04 110
+vertex 330.703 1464.81 110
+endloop
+endfacet
+facet normal -6950.76 17735.8 0
+outer loop
+vertex 330.703 1464.81 1
+vertex 167.99 1401.04 1
+vertex 167.99 1401.04 110
+endloop
+endfacet
+facet normal 0 0 8882.29
+outer loop
+vertex 167.99 1401.04 110
+vertex 349.249 1417.48 110
+vertex 330.703 1464.81 110
+endloop
+endfacet
+facet normal 0 0 8882.31
+outer loop
+vertex 167.99 1401.04 110
+vertex 186.535 1353.72 110
+vertex 349.249 1417.48 110
+endloop
+endfacet
+facet normal 0 0 -9075.1
+outer loop
+vertex 548.971 1547.3 1
+vertex 567.671 1499.16 1
+vertex 403.878 1435.54 1
+endloop
+endfacet
+facet normal 0 0 -9075.1
+outer loop
+vertex 385.178 1483.68 1
+vertex 548.971 1547.3 1
+vertex 403.878 1435.54 1
+endloop
+endfacet
+facet normal -5247.53 -2038.29 0
+outer loop
+vertex 385.178 1483.68 1
+vertex 403.878 1435.54 110
+vertex 385.178 1483.68 110
+endloop
+endfacet
+facet normal -5247.53 -2038.29 0
+outer loop
+vertex 385.178 1483.68 1
+vertex 403.878 1435.54 1
+vertex 403.878 1435.54 110
+endloop
+endfacet
+facet normal 6934.79 -17853.4 0
+outer loop
+vertex 403.878 1435.54 1
+vertex 567.671 1499.16 110
+vertex 403.878 1435.54 110
+endloop
+endfacet
+facet normal 6934.79 -17853.4 0
+outer loop
+vertex 403.878 1435.54 1
+vertex 567.671 1499.16 1
+vertex 567.671 1499.16 110
+endloop
+endfacet
+facet normal 5247.53 2038.29 0
+outer loop
+vertex 567.671 1499.16 1
+vertex 548.971 1547.3 110
+vertex 567.671 1499.16 110
+endloop
+endfacet
+facet normal 5247.53 2038.29 0
+outer loop
+vertex 567.671 1499.16 1
+vertex 548.971 1547.3 1
+vertex 548.971 1547.3 110
+endloop
+endfacet
+facet normal -6934.79 17853.4 0
+outer loop
+vertex 548.971 1547.3 1
+vertex 385.178 1483.68 110
+vertex 548.971 1547.3 110
+endloop
+endfacet
+facet normal -6934.79 17853.4 0
+outer loop
+vertex 548.971 1547.3 1
+vertex 385.178 1483.68 1
+vertex 385.178 1483.68 110
+endloop
+endfacet
+facet normal 0 0 9075.1
+outer loop
+vertex 403.878 1435.54 110
+vertex 567.671 1499.16 110
+vertex 548.971 1547.3 110
+endloop
+endfacet
+facet normal 0 0 9075.1
+outer loop
+vertex 385.178 1483.68 110
+vertex 403.878 1435.54 110
+vertex 548.971 1547.3 110
+endloop
+endfacet
+facet normal 0 0 -4158.17
+outer loop
+vertex 696.058 1478.36 1
+vertex 808.494 1479.28 1
+vertex 710.237 1441.49 1
+endloop
+endfacet
+facet normal 0 0 -4158.17
+outer loop
+vertex 696.058 1478.36 1
+vertex 794.315 1516.15 1
+vertex 808.494 1479.28 1
+endloop
+endfacet
+facet normal -3354.78 -1290.3 0
+outer loop
+vertex 696.058 1478.36 1
+vertex 710.237 1441.49 92
+vertex 696.058 1478.36 92
+endloop
+endfacet
+facet normal -3354.78 -1290.3 0
+outer loop
+vertex 696.058 1478.36 1
+vertex 710.237 1441.49 1
+vertex 710.237 1441.49 92
+endloop
+endfacet
+facet normal 3438.99 -8941.41 0
+outer loop
+vertex 710.237 1441.49 1
+vertex 808.494 1479.28 92
+vertex 710.237 1441.49 92
+endloop
+endfacet
+facet normal 3438.99 -8941.41 0
+outer loop
+vertex 710.237 1441.49 1
+vertex 808.494 1479.28 1
+vertex 808.494 1479.28 92
+endloop
+endfacet
+facet normal 3354.78 1290.3 0
+outer loop
+vertex 808.494 1479.28 1
+vertex 794.315 1516.15 92
+vertex 808.494 1479.28 92
+endloop
+endfacet
+facet normal 3354.78 1290.3 0
+outer loop
+vertex 808.494 1479.28 1
+vertex 794.315 1516.15 1
+vertex 794.315 1516.15 92
+endloop
+endfacet
+facet normal -3438.99 8941.41 0
+outer loop
+vertex 794.315 1516.15 1
+vertex 696.058 1478.36 92
+vertex 794.315 1516.15 92
+endloop
+endfacet
+facet normal -3438.99 8941.41 0
+outer loop
+vertex 794.315 1516.15 1
+vertex 696.058 1478.36 1
+vertex 696.058 1478.36 92
+endloop
+endfacet
+facet normal 0 0 4158.17
+outer loop
+vertex 696.058 1478.36 92
+vertex 808.494 1479.28 92
+vertex 794.315 1516.15 92
+endloop
+endfacet
+facet normal 0 0 4158.17
+outer loop
+vertex 696.058 1478.36 92
+vertex 710.237 1441.49 92
+vertex 808.494 1479.28 92
+endloop
+endfacet
+facet normal 0 0 -4276.12
+outer loop
+vertex 913.02 1859.97 1
+vertex 993.598 1797.57 1
+vertex 950.483 1777.89 1
+endloop
+endfacet
+facet normal 0 0 -4276.11
+outer loop
+vertex 913.02 1859.97 1
+vertex 956.135 1879.65 1
+vertex 993.598 1797.57 1
+endloop
+endfacet
+facet normal -4350.26 -1985.54 0
+outer loop
+vertex 913.02 1859.97 1
+vertex 950.483 1777.89 54
+vertex 913.02 1859.97 54
+endloop
+endfacet
+facet normal -4350.26 -1985.54 0
+outer loop
+vertex 913.02 1859.97 1
+vertex 950.483 1777.89 1
+vertex 950.483 1777.89 54
+endloop
+endfacet
+facet normal 1042.97 -2285.1 0
+outer loop
+vertex 950.483 1777.89 1
+vertex 993.598 1797.57 54
+vertex 950.483 1777.89 54
+endloop
+endfacet
+facet normal 1042.97 -2285.1 0
+outer loop
+vertex 950.483 1777.89 1
+vertex 993.598 1797.57 1
+vertex 993.598 1797.57 54
+endloop
+endfacet
+facet normal 4350.26 1985.53 0
+outer loop
+vertex 993.598 1797.57 1
+vertex 956.135 1879.65 54
+vertex 993.598 1797.57 54
+endloop
+endfacet
+facet normal 4350.26 1985.53 0
+outer loop
+vertex 993.598 1797.57 1
+vertex 956.135 1879.65 1
+vertex 956.135 1879.65 54
+endloop
+endfacet
+facet normal -1042.96 2285.1 0
+outer loop
+vertex 956.135 1879.65 1
+vertex 913.02 1859.97 54
+vertex 956.135 1879.65 54
+endloop
+endfacet
+facet normal -1042.96 2285.1 0
+outer loop
+vertex 956.135 1879.65 1
+vertex 913.02 1859.97 1
+vertex 913.02 1859.97 54
+endloop
+endfacet
+facet normal 0 0 4276.11
+outer loop
+vertex 913.02 1859.97 54
+vertex 993.598 1797.57 54
+vertex 956.135 1879.65 54
+endloop
+endfacet
+facet normal 0 0 4276.12
+outer loop
+vertex 913.02 1859.97 54
+vertex 950.483 1777.89 54
+vertex 993.598 1797.57 54
+endloop
+endfacet
+facet normal 0 0 -20295.8
+outer loop
+vertex 1632.58 1489.3 1
+vertex 1670.49 1387.88 1
+vertex 1494.9 1322.25 1
+endloop
+endfacet
+facet normal 0 0 -20295.8
+outer loop
+vertex 1456.99 1423.67 1
+vertex 1632.58 1489.3 1
+vertex 1494.9 1322.25 1
+endloop
+endfacet
+facet normal -10750.3 -4018.23 0
+outer loop
+vertex 1456.99 1423.67 1
+vertex 1494.9 1322.25 107
+vertex 1456.99 1423.67 107
+endloop
+endfacet
+facet normal -10750.3 -4018.23 0
+outer loop
+vertex 1456.99 1423.67 1
+vertex 1494.9 1322.25 1
+vertex 1494.9 1322.25 107
+endloop
+endfacet
+facet normal 6956.96 -18612.5 0
+outer loop
+vertex 1494.9 1322.25 1
+vertex 1670.49 1387.88 107
+vertex 1494.9 1322.25 107
+endloop
+endfacet
+facet normal 6956.96 -18612.5 0
+outer loop
+vertex 1494.9 1322.25 1
+vertex 1670.49 1387.88 1
+vertex 1670.49 1387.88 107
+endloop
+endfacet
+facet normal 10750.3 4018.22 0
+outer loop
+vertex 1670.49 1387.88 1
+vertex 1632.58 1489.3 107
+vertex 1670.49 1387.88 107
+endloop
+endfacet
+facet normal 10750.3 4018.22 0
+outer loop
+vertex 1670.49 1387.88 1
+vertex 1632.58 1489.3 1
+vertex 1632.58 1489.3 107
+endloop
+endfacet
+facet normal -6956.95 18612.5 0
+outer loop
+vertex 1632.58 1489.3 1
+vertex 1456.99 1423.67 107
+vertex 1632.58 1489.3 107
+endloop
+endfacet
+facet normal -6956.95 18612.5 0
+outer loop
+vertex 1632.58 1489.3 1
+vertex 1456.99 1423.67 1
+vertex 1456.99 1423.67 107
+endloop
+endfacet
+facet normal 0 0 20295.8
+outer loop
+vertex 1494.9 1322.25 107
+vertex 1670.49 1387.88 107
+vertex 1632.58 1489.3 107
+endloop
+endfacet
+facet normal 0 0 20295.8
+outer loop
+vertex 1456.99 1423.67 107
+vertex 1494.9 1322.25 107
+vertex 1632.58 1489.3 107
+endloop
+endfacet
+facet normal 0 0 -110094
+outer loop
+vertex 1168.23 1509.44 1
+vertex 1621.65 1366.06 1
+vertex 1273.44 1233.36 1
+endloop
+endfacet
+facet normal 0 0 -110094
+outer loop
+vertex 1168.23 1509.44 1
+vertex 1516.45 1642.13 1
+vertex 1621.65 1366.06 1
+endloop
+endfacet
+facet normal -29264.1 -11151.8 0
+outer loop
+vertex 1168.23 1509.44 1
+vertex 1273.44 1233.36 107
+vertex 1168.23 1509.44 107
+endloop
+endfacet
+facet normal -29264.1 -11151.8 0
+outer loop
+vertex 1168.23 1509.44 1
+vertex 1273.44 1233.36 1
+vertex 1273.44 1233.36 107
+endloop
+endfacet
+facet normal 14065.7 -36910.6 0
+outer loop
+vertex 1273.44 1233.36 1
+vertex 1621.65 1366.06 107
+vertex 1273.44 1233.36 107
+endloop
+endfacet
+facet normal 14065.7 -36910.6 0
+outer loop
+vertex 1273.44 1233.36 1
+vertex 1621.65 1366.06 1
+vertex 1621.65 1366.06 107
+endloop
+endfacet
+facet normal 29264.1 11151.8 0
+outer loop
+vertex 1621.65 1366.06 1
+vertex 1516.45 1642.13 107
+vertex 1621.65 1366.06 107
+endloop
+endfacet
+facet normal 29264.1 11151.8 0
+outer loop
+vertex 1621.65 1366.06 1
+vertex 1516.45 1642.13 1
+vertex 1516.45 1642.13 107
+endloop
+endfacet
+facet normal -14065.7 36910.6 0
+outer loop
+vertex 1516.45 1642.13 1
+vertex 1168.23 1509.44 107
+vertex 1516.45 1642.13 107
+endloop
+endfacet
+facet normal -14065.7 36910.6 0
+outer loop
+vertex 1516.45 1642.13 1
+vertex 1168.23 1509.44 1
+vertex 1168.23 1509.44 107
+endloop
+endfacet
+facet normal 0 0 110094
+outer loop
+vertex 1168.23 1509.44 107
+vertex 1621.65 1366.06 107
+vertex 1516.45 1642.13 107
+endloop
+endfacet
+facet normal 0 0 110094
+outer loop
+vertex 1168.23 1509.44 107
+vertex 1273.44 1233.36 107
+vertex 1621.65 1366.06 107
+endloop
+endfacet
+facet normal 0 0 -4965
+outer loop
+vertex 1728.72 1289.53 1
+vertex 1742.73 1252.05 1
+vertex 1626.48 1208.59 1
+endloop
+endfacet
+facet normal 0 0 -4965.02
+outer loop
+vertex 1612.47 1246.06 1
+vertex 1728.72 1289.53 1
+vertex 1626.48 1208.59 1
+endloop
+endfacet
+facet normal -4159.4 -1555.25 0
+outer loop
+vertex 1612.47 1246.06 1
+vertex 1626.48 1208.59 112
+vertex 1612.47 1246.06 112
+endloop
+endfacet
+facet normal -4159.4 -1555.25 0
+outer loop
+vertex 1612.47 1246.06 1
+vertex 1626.48 1208.59 1
+vertex 1626.48 1208.59 112
+endloop
+endfacet
+facet normal 4824.73 -12903.4 0
+outer loop
+vertex 1626.48 1208.59 1
+vertex 1742.73 1252.05 112
+vertex 1626.48 1208.59 112
+endloop
+endfacet
+facet normal 4824.73 -12903.4 0
+outer loop
+vertex 1626.48 1208.59 1
+vertex 1742.73 1252.05 1
+vertex 1742.73 1252.05 112
+endloop
+endfacet
+facet normal 4159.38 1555.25 0
+outer loop
+vertex 1742.73 1252.05 1
+vertex 1728.72 1289.53 112
+vertex 1742.73 1252.05 112
+endloop
+endfacet
+facet normal 4159.38 1555.25 0
+outer loop
+vertex 1742.73 1252.05 1
+vertex 1728.72 1289.53 1
+vertex 1728.72 1289.53 112
+endloop
+endfacet
+facet normal -4824.72 12903.4 0
+outer loop
+vertex 1728.72 1289.53 1
+vertex 1612.47 1246.06 112
+vertex 1728.72 1289.53 112
+endloop
+endfacet
+facet normal -4824.72 12903.4 0
+outer loop
+vertex 1728.72 1289.53 1
+vertex 1612.47 1246.06 1
+vertex 1612.47 1246.06 112
+endloop
+endfacet
+facet normal 0 0 4965.01
+outer loop
+vertex 1626.48 1208.59 112
+vertex 1742.73 1252.05 112
+vertex 1728.72 1289.53 112
+endloop
+endfacet
+facet normal 0 0 4965.02
+outer loop
+vertex 1612.47 1246.06 112
+vertex 1626.48 1208.59 112
+vertex 1728.72 1289.53 112
+endloop
+endfacet
+facet normal 0 0 -12424.6
+outer loop
+vertex 1315.53 1224.59 1
+vertex 1511.52 1228.61 1
+vertex 1340.07 1161.71 1
+endloop
+endfacet
+facet normal 0 0 -12424.7
+outer loop
+vertex 1315.53 1224.59 1
+vertex 1486.98 1291.5 1
+vertex 1511.52 1228.61 1
+endloop
+endfacet
+facet normal -5345.57 -2086.06 0
+outer loop
+vertex 1315.53 1224.59 1
+vertex 1340.07 1161.71 86
+vertex 1315.53 1224.59 86
+endloop
+endfacet
+facet normal -5345.57 -2086.06 0
+outer loop
+vertex 1315.53 1224.59 1
+vertex 1340.07 1161.71 1
+vertex 1340.07 1161.71 86
+endloop
+endfacet
+facet normal 5687.21 -14573.6 0
+outer loop
+vertex 1340.07 1161.71 1
+vertex 1511.52 1228.61 86
+vertex 1340.07 1161.71 86
+endloop
+endfacet
+facet normal 5687.21 -14573.6 0
+outer loop
+vertex 1340.07 1161.71 1
+vertex 1511.52 1228.61 1
+vertex 1511.52 1228.61 86
+endloop
+endfacet
+facet normal 5345.58 2086.06 0
+outer loop
+vertex 1511.52 1228.61 1
+vertex 1486.98 1291.5 86
+vertex 1511.52 1228.61 86
+endloop
+endfacet
+facet normal 5345.58 2086.06 0
+outer loop
+vertex 1511.52 1228.61 1
+vertex 1486.98 1291.5 1
+vertex 1486.98 1291.5 86
+endloop
+endfacet
+facet normal -5687.22 14573.6 0
+outer loop
+vertex 1486.98 1291.5 1
+vertex 1315.53 1224.59 86
+vertex 1486.98 1291.5 86
+endloop
+endfacet
+facet normal -5687.22 14573.6 0
+outer loop
+vertex 1486.98 1291.5 1
+vertex 1315.53 1224.59 1
+vertex 1315.53 1224.59 86
+endloop
+endfacet
+facet normal 0 0 12424.7
+outer loop
+vertex 1315.53 1224.59 86
+vertex 1511.52 1228.61 86
+vertex 1486.98 1291.5 86
+endloop
+endfacet
+facet normal 0 0 12424.6
+outer loop
+vertex 1315.53 1224.59 86
+vertex 1340.07 1161.71 86
+vertex 1511.52 1228.61 86
+endloop
+endfacet
+facet normal 0 0 -14105.5
+outer loop
+vertex 1658.99 963.698 1
+vertex 1815.4 875.179 1
+vertex 1736.62 829.579 1
+endloop
+endfacet
+facet normal 0 0 -14105.5
+outer loop
+vertex 1658.99 963.698 1
+vertex 1737.76 1009.3 1
+vertex 1815.4 875.179 1
+endloop
+endfacet
+facet normal -34200.1 -19796.8 0
+outer loop
+vertex 1658.99 963.698 1
+vertex 1736.62 829.579 256
+vertex 1658.99 963.698 256
+endloop
+endfacet
+facet normal -34200.1 -19796.8 0
+outer loop
+vertex 1658.99 963.698 1
+vertex 1736.62 829.579 1
+vertex 1736.62 829.579 256
+endloop
+endfacet
+facet normal 11628 -20088 0
+outer loop
+vertex 1736.62 829.579 1
+vertex 1815.4 875.179 256
+vertex 1736.62 829.579 256
+endloop
+endfacet
+facet normal 11628 -20088 0
+outer loop
+vertex 1736.62 829.579 1
+vertex 1815.4 875.179 1
+vertex 1815.4 875.179 256
+endloop
+endfacet
+facet normal 34200.1 19796.9 0
+outer loop
+vertex 1815.4 875.179 1
+vertex 1737.76 1009.3 256
+vertex 1815.4 875.179 256
+endloop
+endfacet
+facet normal 34200.1 19796.9 0
+outer loop
+vertex 1815.4 875.179 1
+vertex 1737.76 1009.3 1
+vertex 1737.76 1009.3 256
+endloop
+endfacet
+facet normal -11628 20087.9 0
+outer loop
+vertex 1737.76 1009.3 1
+vertex 1658.99 963.698 256
+vertex 1737.76 1009.3 256
+endloop
+endfacet
+facet normal -11628 20087.9 0
+outer loop
+vertex 1737.76 1009.3 1
+vertex 1658.99 963.698 1
+vertex 1658.99 963.698 256
+endloop
+endfacet
+facet normal 0 0 14105.5
+outer loop
+vertex 1658.99 963.698 256
+vertex 1815.4 875.179 256
+vertex 1737.76 1009.3 256
+endloop
+endfacet
+facet normal 0 0 14105.5
+outer loop
+vertex 1658.99 963.698 256
+vertex 1736.62 829.579 256
+vertex 1815.4 875.179 256
+endloop
+endfacet
+facet normal 0 0 -5733.56
+outer loop
+vertex 1667.2 1077.54 1
+vertex 1710.12 1001.91 1
+vertex 1652.78 969.37 1
+endloop
+endfacet
+facet normal 0 0 -5733.54
+outer loop
+vertex 1609.86 1045 1
+vertex 1667.2 1077.54 1
+vertex 1652.78 969.37 1
+endloop
+endfacet
+facet normal -19286.9 -10945.1 0
+outer loop
+vertex 1609.86 1045 1
+vertex 1652.78 969.37 256
+vertex 1609.86 1045 256
+endloop
+endfacet
+facet normal -19286.9 -10945.1 0
+outer loop
+vertex 1609.86 1045 1
+vertex 1652.78 969.37 1
+vertex 1652.78 969.37 256
+endloop
+endfacet
+facet normal 8297.62 -14621.6 0
+outer loop
+vertex 1652.78 969.37 1
+vertex 1710.12 1001.91 256
+vertex 1652.78 969.37 256
+endloop
+endfacet
+facet normal 8297.62 -14621.6 0
+outer loop
+vertex 1652.78 969.37 1
+vertex 1710.12 1001.91 1
+vertex 1710.12 1001.91 256
+endloop
+endfacet
+facet normal 19286.9 10945.1 0
+outer loop
+vertex 1710.12 1001.91 1
+vertex 1667.2 1077.54 256
+vertex 1710.12 1001.91 256
+endloop
+endfacet
+facet normal 19286.9 10945.1 0
+outer loop
+vertex 1710.12 1001.91 1
+vertex 1667.2 1077.54 1
+vertex 1667.2 1077.54 256
+endloop
+endfacet
+facet normal -8297.59 14621.6 0
+outer loop
+vertex 1667.2 1077.54 1
+vertex 1609.86 1045 256
+vertex 1667.2 1077.54 256
+endloop
+endfacet
+facet normal -8297.59 14621.6 0
+outer loop
+vertex 1667.2 1077.54 1
+vertex 1609.86 1045 1
+vertex 1609.86 1045 256
+endloop
+endfacet
+facet normal 0 0 5733.56
+outer loop
+vertex 1652.78 969.37 256
+vertex 1710.12 1001.91 256
+vertex 1667.2 1077.54 256
+endloop
+endfacet
+facet normal 0 0 5733.54
+outer loop
+vertex 1609.86 1045 256
+vertex 1652.78 969.37 256
+vertex 1667.2 1077.54 256
+endloop
+endfacet
+endsolid Mesh.segmented
